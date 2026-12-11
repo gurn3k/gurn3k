@@ -72,8 +72,9 @@ The rule I built it around: **every price has to add up to exactly the money lef
 
 - **Bid to, not just value:** the live price, tilted up to ±20% toward the categories my roster is losing, and capped at what I can actually bid
 - **Dropped my own data source before launch:** Basketball-Reference's terms rule out tools built on scraped data. I compared five alternatives, moved to a licensed API, and checked that all 582 players' stats matched exactly
-- **Parked a finished feature rather than shipping one that couldn't work:** Yahoo sign-in and live draft sync were built, then Yahoo started requiring approval for its Fantasy API. I've applied, and sync waits on a branch until approval comes through. A read-only Chrome side panel is next, one that never reads Yahoo's pages. I've emailed Yahoo about its use, and it waits on the same approval
-- **Used in a live draft run**, with 12 decision records and 90 automated tests
+- **Waited for approval rather than shipping a button that couldn't work:** Yahoo sign-in and live draft sync were built, then Yahoo started requiring approval for its Fantasy API. Yahoo has since approved reading league settings, so league import is being rebuilt to that agreement and is now in testing. Live draft sync and a read-only Chrome side panel each wait on a further approval
+- **Easy to pick up mid-draft:** a short welcome, then an optional 5-step on-screen tour that rings the real controls one at a time
+- **Used in a live draft run**, with 12 decision records and 97 automated tests
 - **Reviewed before it went further:** a review pass found 18 problems, such as prices that stopped adding up in some leagues. All 18 are fixed with tests, and [the findings](https://github.com/gurn3k/auction-draft-tool-kit/blob/main/docs/FINDINGS.md) list what's still open
 - **Stack:** vanilla JavaScript · balldontlie API · Vercel. No framework, no build step
 
