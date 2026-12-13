@@ -72,11 +72,11 @@ The rule I built it around: **every price has to add up to exactly the money lef
 
 - **Bid to, not just value:** the live price, tilted up to ±20% toward the categories my roster is losing, and capped at what I can actually bid
 - **Dropped my own data source before launch:** Basketball-Reference's terms rule out tools built on scraped data. I compared five alternatives, moved to a licensed API, and checked that all 582 players' stats matched exactly
-- **Waited for approval rather than shipping a button that couldn't work:** Yahoo sign-in and live draft sync were built, then Yahoo started requiring approval for its Fantasy API. Yahoo has since approved reading league settings, so league import is being rebuilt to that agreement and is now in testing. Live draft sync and a read-only Chrome side panel each wait on a further approval
+- **Waited for approval rather than shipping a button that couldn't work:** Yahoo sign-in and live draft sync were built, then Yahoo started requiring approval for its Fantasy API. Yahoo approved reading league settings, so I rebuilt the import to that agreement and shipped it: Connect Yahoo fills in a league's teams, roster spots and categories, and nothing from Yahoo is saved. Live draft sync and a read-only Chrome side panel each wait on a further approval
 - **Easy to pick up mid-draft:** a short welcome, then an optional 5-step on-screen tour that rings the real controls one at a time
-- **Used in a live draft run**, with 12 decision records and 97 automated tests
+- **Used in a live draft run**, with 13 decision records and 152 automated tests
 - **Reviewed before it went further:** a review pass found 18 problems, such as prices that stopped adding up in some leagues. All 18 are fixed with tests, and [the findings](https://github.com/gurn3k/auction-draft-tool-kit/blob/main/docs/FINDINGS.md) list what's still open
-- **Stack:** vanilla JavaScript · balldontlie API · Vercel. No framework, no build step
+- **Stack:** vanilla JavaScript · balldontlie API · Yahoo Fantasy API · Vercel. No framework, no build step
 
 ### <img src="assets/icons/judging-the-judge.svg" width="22" height="22" align="absmiddle" alt=""> [Judging the Judge](https://github.com/gurn3k/llm-output-quality-scoring-guide) · [Findings report ↗](https://www.gurn3k.com/judging-the-judge/)
 
